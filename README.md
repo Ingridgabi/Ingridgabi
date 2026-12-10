@@ -1,6 +1,6 @@
 ![Oi, eu sou a Ingrid! Análise de Dados e Power BI. Capivara animada com notebook e canequinha.](assets/capivara-dados.gif)
 
-Estudo Análise e Desenvolvimento de Sistemas e estou direcionando minha carreira para Análise de Dados e BI. Gosto de investigar o que explica um resultado, como a diferença entre o que foi vendido e a meta.
+Sou graduada em Análise e Desenvolvimento de Sistemas, com foco em Análise de Dados e Business Intelligence. Gosto de investigar o que explica os resultados, identificar padrões e transformar dados em informações que apoiam a tomada de decisão. Desenvolvo projetos em Power BI, DAX, Power Query e Excel, unindo conhecimento técnico à minha experiência com indicadores de desempenho e logística.
 
 Trabalho com **Power BI, Power Query, DAX e Excel** nos meus projetos e estou aprendendo **SQL**.
 
