@@ -1,16 +1,23 @@
-<img align="right" width="340" src="https://ingridgabi.github.io/portfolio/assets/export-flow.jpg" alt="Ilustração em estilo miniatura da cadeia de exportação, da fábrica ao porto" />
+<img align="right" width="340" src="https://raw.githubusercontent.com/Ingridgabi/Ingridgabi/main/assets/logistica-animada.gif" alt="Animação de logística internacional com navio, contêineres e guindaste portuário" />
+
 
 # Oi, eu sou a Ingrid! 🤎
 
+
 **Logística Internacional · Exportações · Power BI**
+
 
 Da operação à inteligência de dados.
 
+
 Sou graduada em Análise e Desenvolvimento de Sistemas, com mais de **5 anos de experiência em logística**, acompanhando cerca de 45 embarques internacionais por semana. Minha trajetória inclui programação de embarques, monitoramento de prazos, custos, indicadores e relacionamento com transportadoras e agentes de carga.
+
 
 Combino essa experiência com tecnologia para desenvolver dashboards e soluções que tornam a operação mais clara e apoiam a tomada de decisão.
 
+
 ## ✦ Projetos em destaque
+
 
 | Projeto | O que você encontra |
 | :--- | :--- |
@@ -19,14 +26,20 @@ Combino essa experiência com tecnologia para desenvolver dashboards e soluçõe
 | 📈 **[Porsche Sales Dashboard](https://github.com/Ingridgabi/porsche-sales-dashboard)** | Visualização interativa de dados de vendas. |
 | 📦 **[Doce Mel Gestão](https://github.com/Ingridgabi/docemel-gestao)** | Sistema de gestão com vendas, estoque e relatórios. |
 
+
 ## ✦ Ferramentas e competências
+
 
 **Logística:** exportação marítima, programação, acompanhamento de embarques, indicadores e custos operacionais.
 
+
 **Dados:** Power BI · DAX · Power Query · Excel · Modelagem de dados · SQL em aprendizado.
+
 
 **Tecnologia:** HTML · CSS · JavaScript.
 
+
 ---
+
 
 **[Conheça meu portfólio profissional ↗](https://ingridgabi.github.io/portfolio/)** · **[LinkedIn ↗](https://www.linkedin.com/in/ingrid-ferreira-cs)**
