@@ -1,16 +1,32 @@
-![Oi, eu sou a Ingrid! Análise de Dados e Power BI. Capivara animada com notebook e canequinha.](assets/capivara-dados.gif)
+<img align="right" width="340" src="https://ingridgabi.github.io/portfolio/assets/export-flow.jpg" alt="Ilustração em estilo miniatura da cadeia de exportação, da fábrica ao porto" />
 
-Sou graduada em Análise e Desenvolvimento de Sistemas, com foco em Análise de Dados e Business Intelligence. Gosto de investigar o que explica os resultados, identificar padrões e transformar dados em informações que apoiam a tomada de decisão. Desenvolvo projetos em Power BI, DAX, Power Query e Excel, unindo conhecimento técnico à minha experiência com indicadores de desempenho e logística.
+# Oi, eu sou a Ingrid! 🤎
 
-Trabalho com **Power BI, Power Query, DAX e Excel** nos meus projetos e estou aprendendo **SQL**.
+**Logística Internacional · Exportações · Power BI**
 
-## Projetos em destaque
+Da operação à inteligência de dados.
 
-[![Rede Aurora — dashboard comercial. Abrir no Power BI.](assets/rede-aurora.png)](https://app.powerbi.com/view?r=eyJrIjoiMjViZDY0NmMtYjU4OS00NmFiLWI0YTItOWNiMmM4MDU0N2YxIiwidCI6IjRkN2ZkODgwLTVjZGQtNGZiMC04YTMyLWYxYzNjYzM0NDc2ZCJ9)
+Sou graduada em Análise e Desenvolvimento de Sistemas, com mais de **5 anos de experiência em logística**, acompanhando cerca de 45 embarques internacionais por semana. Minha trajetória inclui programação de embarques, monitoramento de prazos, custos, indicadores e relacionamento com transportadoras e agentes de carga.
 
-Contribuí com medidas DAX e validação de indicadores de faturamento e volume de serviços em relação às metas.
+Combino essa experiência com tecnologia para desenvolver dashboards e soluções que tornam a operação mais clara e apoiam a tomada de decisão.
 
-- **[Porsche Sales Dashboard](https://github.com/Ingridgabi/porsche-sales-dashboard)** — visualização interativa de dados de vendas.
-- **[Doce Mel Gestão](https://github.com/Ingridgabi/docemel-gestao)** — sistema de gestão com vendas, estoque e relatórios.
+## ✦ Projetos em destaque
 
-**[Portfólio](https://ingridgabi.github.io/portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/ingrid-ferreira-cs)**
+| Projeto | O que você encontra |
+| :--- | :--- |
+| 🚢 **[Logistics Intelligence](https://ingridgabi.github.io/portfolio/projetos/logistics-intelligence.html)** | Torre de controle de exportações marítimas, com programação, OTD, OTIF, alertas, rastreamento e custos. Dados exclusivamente fictícios. |
+| 📊 **Rede Aurora** | Dashboard comercial em Power BI. Medidas DAX, indicadores, metas e desempenho. [Fase 1](https://app.powerbi.com/view?r=eyJrIjoiMjViZDY0NmMtYjU4OS00NmFiLWI0YTItOWNiMmM4MDU0N2YxIiwidCI6IjRkN2ZkODgwLTVjZGQtNGZiMC04YTMyLWYxYzNjYzM0NDc2ZCJ9) · [Fase 2](https://app.powerbi.com/view?r=eyJrIjoiZTk5YzZmZGYtMGMwZS00ZGU3LWFiNGUtYThhY2VlMWMwYWQzIiwidCI6IjRkN2ZkODgwLTVjZGQtNGZiMC04YTMyLWYxYzNjYzM0NDc2ZCJ9) |
+| 📈 **[Porsche Sales Dashboard](https://github.com/Ingridgabi/porsche-sales-dashboard)** | Visualização interativa de dados de vendas. |
+| 📦 **[Doce Mel Gestão](https://github.com/Ingridgabi/docemel-gestao)** | Sistema de gestão com vendas, estoque e relatórios. |
+
+## ✦ Ferramentas e competências
+
+**Logística:** exportação marítima, programação, acompanhamento de embarques, indicadores e custos operacionais.
+
+**Dados:** Power BI · DAX · Power Query · Excel · Modelagem de dados · SQL em aprendizado.
+
+**Tecnologia:** HTML · CSS · JavaScript.
+
+---
+
+**[Conheça meu portfólio profissional ↗](https://ingridgabi.github.io/portfolio/)** · **[LinkedIn ↗](https://www.linkedin.com/in/ingrid-ferreira-cs)**
